@@ -1,0 +1,20 @@
+{
+  "name": "nho-landing-page",
+  "version": "1.0.0",
+  "description": "Nhớ / Lovepings - Landing page with Vercel Web Analytics",
+  "type": "module",
+  "scripts": {
+    "build": "node build.js",
+    "dev": "npm run build && npx serve .",
+    "lint": "echo 'No linter configured for static HTML'"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/analytics": "^1.1.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.19.11"
+  }
+}
